@@ -13,6 +13,7 @@ class TypeFactory
             'email' => EmailField::class,
             'select' => BaseField::class,
             'url' => UrlField::class,
+            'multiselect' => MultiSelectField::class,
         ];
     }
 
